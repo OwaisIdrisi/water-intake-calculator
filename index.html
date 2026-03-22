@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Water Intake Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    
+    <h1>Daily Water Intake Calculator</h1>
+
+    <p>
+      Use this calculator to estimate how much water you should drink daily.
+    </p>
+
+   
+  
+    
+    <img src="water_bottle.gif" alt="" class="bottle"/>
+
+    <form id="waterForm">
+
+      <label>Age:</label>
+      <input type="number" id="age" required />
+
+      <label>Gender:</label>
+      <div>
+        <input type="radio" name="gender" value="male" checked /> Male
+        <input type="radio" name="gender" value="female" /> Female
+      </div>
+
+      <label>Height:</label>
+      <div class="row">
+        <input type="number" id="feet" placeholder="ft" />
+        <input type="number" id="inch" placeholder="in" />
+      </div>
+
+      <label>Weight (kg):</label>
+      <input type="number" id="weight" required />
+
+      <label>Activity Level:</label>
+      <select id="activity">
+        <option value="1">Sedentary</option>
+        <option value="1.2">Moderate</option>
+        <option value="1.4">Active</option>
+      </select>
+
+      <label>Climate:</label>
+      <select id="climate">
+        <option value="1">Normal</option>
+        <option value="1.2">Hot</option>
+      </select>
+
+      <button type="button" onclick="calculateWater()">Calculate</button>
+      <button type="reset">Reset</button>
+
+    </form>
+
+    <h2 id="result"></h2>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
